@@ -1,0 +1,2 @@
+{"timestamp": "2025-08-14T16:31:31.742993", "function": "transfer_funds", "module": "__main__", "args": "('ACC123', 'ACC456', 500.0)", "kwargs": "{}", "user": "lojac", "status": "success", "execution_time": 4.9e-05, "result": "Transferred $500.0 from ACC123 to ACC456"}
+{"timestamp": "2025-08-14T16:31:31.743353", "function": "transfer_funds", "module": "__main__", "args": "('ACC789', 'ACC101', 15000.0)", "kwargs": "{}", "user": "lojac", "status": "error", "execution_time": 6e-06, "error": "Amount exceeds daily limit"}
